@@ -1,0 +1,18 @@
+Problem: Buy common items spends me many time of day
+
+Solution: I need to create an automatization that allows me to do the shopping throw a telegram chat bot.
+
+Acceptance criteria:
+- I want that the telegram chat bot ask to me the characteristic of the item, for example y want to say that I need buy a pencil, I want that the bot ask me for the pencil characteristics like the brand, the color, the price range, then the bot is going to do a web search having in account all de characteristics, then i want a list with the three better option to select de one for me, and begins with the purchasing process.
+- Please use Deep Agent Lang chain
+
+Example:
+Person: I want a new pen
+Bot: What color?
+Person: Red
+Bot: what price range?
+Person: Please list the three shipper. OR Person: Between 400 and 1000 COP.
+
+Security considerations: I want to restrict the agent use to a specific telegram user.
+
+Testing: Please add test of happy an unhappy paths
